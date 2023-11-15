@@ -19,8 +19,8 @@ Un ejemplo de su uso:
 ```scala
  def integral(a: Double, b: Double, f: Double => Double): Double  = 
     val h = (b - a)
-    val h1 = (a + b) / 2
-    val resultado = (h) * (f(a) + 4 * f(h1) + f(b))/6
+    val x_media = (a + b) / 2
+    val resultado = (h) * (f(a) + 4 * f(x_media) + f(b))/6
     resultado
 
 ``` 
@@ -31,7 +31,7 @@ un double con el nombre "a", un segundo double con el nombre **"b"**, y una func
 double para retornar igualmente un double
 Dentro de la funcion "integral" declaramos 3 variables
 1. **"h"**, esta se encarga de restar b-a
-2. **"h1"** esta hace el calculo de (a+b)/2
+2. **"x_media"** esta hace el calculo de (a+b)/2
 Estos valores se calculan para simplificar el calculo de la variable **"resultado"**.
 3. **"resultado"**, esta variable se encarga de hacer el calculo de la aproximacion del valor de la integral 
  ![image](https://github.com/JuanD425567/Proyecto-de-Investigacion/assets/115765197/80351f41-2d4e-4960-8644-d6c026971e9f)
