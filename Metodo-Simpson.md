@@ -49,9 +49,14 @@ Despues de todo este proceso la funcion "integral" retorna un Double
 
 Aqui se define la funcion de nombre **"calculo_error"**, la cual recibe 2 parametros de tipo Double,** "a"** y **"b"**
 retornando un Double
+
 -Dentro de la funcion se declara la variable **"margen"** que se encarga de restar el parametro **"a"** y **"b"**
 **"a-b"**
  Devolviendo **"margen"**
+
+-Usamos "math.abs" para calcular el valor absoluto que existe en el resultado de la resta, ya que el valor absoluto nunca va ser negativo y por lo tanto
+el margen de error no va ser negativo.
+
 -El proposito de esta funcion definida es el calcular el margen de error que existe entre la aproximacion
 y el valor real
 
@@ -88,7 +93,7 @@ funcion.
 
 3.Calculo error se encarga de enviar el valor obtenido de la integral, con el valor obtenido de la aproximacion
 a la funcion definida **"calculo_error"**, la cual retorna el valor que existe de error entre la aproximacion
-y el resultado obtenido.
+y el resultado obtenido
 
 
 
